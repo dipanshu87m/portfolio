@@ -8,4 +8,11 @@ import tailwindcss from '@tailwindcss/vite'
 export default defineConfig({
   base: '/portfolio/',
   plugins: [react(), tailwindcss()],
+  // Use a numeric host so builds still work if this machine cannot resolve localhost.
+  server: {
+    host: '127.0.0.1',
+  },
+  preview: {
+    host: '127.0.0.1',
+  },
 })

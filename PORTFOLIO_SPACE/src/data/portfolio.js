@@ -2,12 +2,12 @@ export const profile = {
   name: 'Dipanshu Barfa',
   shortName: 'Dipanshu',
   imageUrl: null,
-  title: 'Backend Engineer | Java | Spring Boot | Spring AI',
+  title: 'Software Engineer | Java | Spring Boot | Spring AI',
   tagline:
-    'Backend Engineer with 2 years of experience building production systems in Java and Spring Boot. I design REST APIs, AI-powered product features, event-driven microservices, and Policy-as-Code authorization for enterprise deployments.',
-  email: 'barfadipanshu87@gmail.com',
-  phone: '+91-8349487113',
-  whatsapp: 'https://wa.me/918349487113',
+    'Software Engineer with 2+ years of experience building production systems in Java and Spring Boot. I design REST APIs, AI-powered product features, event-driven microservices, and Policy-as-Code authorization for enterprise deployments.',
+  email: 'barfadipanshu7m@gmail.com',
+  phone: '+91-9203340402',
+  whatsapp: 'https://wa.me/919203340402',
   github: 'https://github.com/dipanshu87m',
   linkedin: 'https://linkedin.com/in/dipanshumbarfa',
   // Put your PDF at: public/resume.pdf — it will be served at /portfolio/resume.pdf
@@ -16,7 +16,7 @@ export const profile = {
 }
 
 export const about =
-  'I am Dipanshu Barfa, a Backend Engineer based in Indore, India, with 2 years of experience at VisionWaves Technologies, a product-based startup. I build enterprise-grade systems with Java and Spring Boot, including AI-powered email intelligence used across web, mobile, and voice clients, and a Policy-as-Code platform with Open Policy Agent for centralized RBAC and ABAC authorization at scale. My work spans LLM pipelines with Llama and Groq, asynchronous Kafka architectures, multi-provider integrations with Microsoft Graph, Gmail, and Exchange EWS, and DevSecOps practices with Docker, Kubernetes, Trivy, and Snyk. I own features end to end, mentor junior engineers, and contribute to architecture and delivery in agile teams.'
+  'I am Dipanshu Barfa, a Software Engineer based in Indore, India, with 2+ years of experience at VisionWaves Technologies, a product-based startup. I build enterprise-grade systems with Java and Spring Boot, including AI-powered email intelligence used across web, mobile, and voice clients, and a Policy-as-Code platform with Open Policy Agent for centralized RBAC and ABAC authorization at scale. My work spans LLM pipelines with Llama and Groq, asynchronous Kafka architectures, multi-provider integrations with Microsoft Graph, Gmail, and Exchange EWS, and DevSecOps practices with Docker, Kubernetes, Trivy, and Snyk. I own features end to end, mentor junior engineers, and contribute to architecture and delivery in agile teams.'
 
 export const workedWith = [
   'Email Singularity',

@@ -47,7 +47,7 @@ export function ContactSection() {
         aria-hidden
       />
       <p className="mx-auto mt-8 max-w-xl text-center text-sm leading-relaxed text-muted sm:text-base">
-        Open to discussing backend engineering roles, project collaborations,
+        Open to discussing software engineering roles, project collaborations,
         and new opportunities.
       </p>
       <div className="mx-auto mt-12 grid max-w-3xl gap-4 sm:grid-cols-2">
